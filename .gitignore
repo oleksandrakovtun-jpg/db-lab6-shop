@@ -1,0 +1,6 @@
+*.pem
+.env
+*.sql
+__pycache__/
+*.pyc
+.aws/
